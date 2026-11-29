@@ -16,7 +16,7 @@ sfm but 64 bit and on a newer engine, so it doesnt die the second you load a big
 - viewport effects: reflections, dof, fog, color stuff, plus reshade
 - material editor with pbr, you can paint right on the model
 - geometry editor and full model builder (merge models into one)
-- hammer++ built in, edit the map and it rebuilds right in the viewport, you can animate map objects too
+- hammer++ built in, edit the map and it rebuilds right in the viewport, you can animate map objects too (we are workin on a new hammer so okayboy)
 - import gltf models
 - video textures and render straight to video
 - workshop downloader, paste gmod or sfm workshop links and it installs them
