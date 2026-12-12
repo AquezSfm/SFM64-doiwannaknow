@@ -23,6 +23,10 @@ sfm but 64 bit and on a newer engine, so it doesnt die the second you load a big
 - content browser that mounts gmod / other games folders
 - python scripting
 - discord status
+- plugins! drop a dll in and it adds its own menus, panels, right click stuff and console commands. header + examples are in the `sdk` folder
+- new plugins get tested in the background first so a broken one cant take sfm64 down with it, and you can remove them with right click
+- if something does crash you get a crash report window, it also saves to `sfm64/crash-reports`
+- directx 12 is the default now (faster), dx9 still there if you need it
 
 ## install
 
@@ -35,7 +39,18 @@ Your projects and autosaves live in `SFM64/sfm64/user`. Keep that folder when yo
 
 ## bugs
 
-stuff still breaks sometimes, its not done. if something crashes send the `sfm64/engine-errors.log` file and what you were doing
+stuff still breaks sometimes, its not done. if something crashes send the report from `sfm64/crash-reports` (or `sfm64/engine-errors.log`) and what you were doing
+
+## credits
+
+- Valve for the Source engine and SFM
+- ficool2 for Hammer++ (downloaded from the official site, not bundled) and sfm_pbr
+- BSPSource by ata4 and contributors (GPL-3.0, source at github.com/ata4/bspsrc)
+- Qt and Qt Advanced Docking System by Uwe Kindler
+- ReShade by crosire, and everyone who made the shader packs in `sfm64/reshade`
+- Python
+- everyone who tested and sent crash logs
+
 
 
 
