@@ -27,6 +27,14 @@ sfm but 64 bit and on a newer engine, so it doesnt die the second you load a big
 - new plugins get tested in the background first so a broken one cant take sfm64 down with it, and you can remove them with right click
 - if something does crash you get a crash report window, it also saves to `sfm64/crash-reports`
 - directx 12 is the default now (faster), dx9 still there if you need it
+- volumetric lights, real light beams with shadows (god rays), half res in the viewport so its not laggy
+- tons of lights wont kill your fps anymore (deferred lighting on dx12)
+- bake light: edit the map in map mode and it recomputes the map's lighting with your changes
+- map mode: move, rotate, scale props of the map itself or give them a pbr look, no animation set needed
+- color grading layers: levels, filmic curve, tint, color balance, curves, lut, bloom
+- saving doesnt freeze the window anymore, even on huge sessions
+- most sfm python scripts and rigs just work (pyside too)
+- half res ambient occlusion option if ao is too heavy
 
 ## install
 
