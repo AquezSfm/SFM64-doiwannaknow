@@ -39,10 +39,12 @@ sfm but 64 bit and on a newer engine, so it doesnt die the second you load a big
 ## install
 
 1. Install **Source SDK Base 2013 Multiplayer** on Steam (its free, Library > Tools). you dont need to own hl2
-2. Download `SFM64.zip` from the latest release and extract it anywhere
+2. Download `SFM64.zip` from the latest release and extract it somewhere you can write, like Documents or `D:\`. **not** in Program Files, windows wont let it copy the sdk files there
 3. Run `SFM64/SFM64.exe`. the first start copies the hl2 files from the sdk into the SFM64 folder, takes a minute or two (only once)
 
 Your projects and autosaves live in `SFM64/sfm64/user`. Keep that folder when you update
+
+if windows says `launcher.dll` is a **bad image** (error 0xc0e90002), thats Smart App Control blocking it because our files arent signed yet. you can turn it off in Windows Security > App & browser control > Smart App Control, but windows only lets you turn it back on by resetting the pc, so think about it first
 
 ## bugs
 
