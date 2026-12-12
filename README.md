@@ -50,13 +50,30 @@ stuff still breaks sometimes, its not done. if something crashes send the report
 
 ## credits
 
-- Valve for the Source engine and SFM
-- ficool2 for Hammer++ (downloaded from the official site, not bundled) and sfm_pbr
-- BSPSource by ata4 and contributors (GPL-3.0, source at github.com/ata4/bspsrc)
-- Qt and Qt Advanced Docking System by Uwe Kindler
-- ReShade by crosire, and everyone who made the shader packs in `sfm64/reshade`
-- Python
-- everyone who tested and sent crash logs
+sfm64 stands on a lot of other peoples work, huge thanks to all of them
+
+**engine & sfm**
+- Valve, for the Source engine, the Source SDK 2013 and Source Filmmaker itself. sfm64 is built on top of their work and wouldnt exist without it
+- the hl2 content (models, materials, sounds) comes from Source SDK Base 2013 Multiplayer, copied from your own Steam on the first start
+
+**map stuff**
+- ficool2 for Hammer++ (sfm64 downloads it from the official site, its not bundled)
+- BSPSource by ata4 and contributors, used to open .bsp maps for editing (GPL-3.0, source at github.com/ata4/bspsrc). it runs on a small OpenJDK java runtime, its own license files are in `tools/bspsrc/legal`
+
+**rendering**
+- ficool2 for sfm_pbr, the pbr shaders started from it
+- ReShade by crosire, plus the libraries it uses (Dear ImGui, MinHook, stb, glad, utfcpp and others, licenses in `sfm64/reshade/licenses`)
+- everyone who made the shader packs that come with it: SweetFX, qUINT, iMMERSE, METEOR, OtisFX, Depth3D, AstrayFX, FXShaders, prod80, CorgiFX, CobraFX, Insane-Shaders, fubax, crt-royale, vort, ZenteonFX, potatoFX, CShade, LumeniteFX, BX-Shade, dh, Warp-FX, PumboAutoHDR, UniqFX, verfx and the rest in `sfm64/reshade/packages`. each pack keeps its own license in its folder
+- Microsoft for DirectX 12 and the DirectX shader compiler
+
+**ui & scripting**
+- Qt (LGPL), the whole interface is made with it
+- Qt Advanced Docking System by Uwe Kindler, all the panels you can drag around
+- Python, with OpenSSL, SQLite and libffi inside it, for scripts and rigs
+
+**people**
+- everyone who tested the betas, sent crash logs and screenshots, and told me what was broken
+- the sfm community for years of models, maps, scripts and tutorials
 
 
 
