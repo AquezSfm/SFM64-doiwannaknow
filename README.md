@@ -30,10 +30,9 @@ sfm but 64 bit and on a newer engine, so it doesnt die the second you load a big
 
 ## install
 
-1. Open the latest release and download every part (`SFM64.zip.001` and `SFM64.zip.002`)
-2. Put them in the same folder
-3. Open `SFM64.zip.001` with 7-Zip and extract. 7-Zip joins the parts by itself
-4. Run `SFM64/SFM64.exe`
+1. Install **Source SDK Base 2013 Multiplayer** on Steam (its free, Library > Tools). you dont need to own hl2
+2. Download `SFM64.zip` from the latest release and extract it anywhere
+3. Run `SFM64/SFM64.exe`. the first start copies the hl2 files from the sdk into the SFM64 folder, takes a minute or two (only once)
 
 Your projects and autosaves live in `SFM64/sfm64/user`. Keep that folder when you update
 
