@@ -75,7 +75,7 @@ sfm64 stands on a lot of other peoples work, huge thanks to all of them
 
 **people**
 - everyone who tested the betas, sent crash logs and screenshots, and told me what was broken
-- the sfm community for years of models, maps, scripts and tutorials
+- the fc community for years of models, maps, scripts and tutorials
 
 
 
