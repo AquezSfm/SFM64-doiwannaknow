@@ -2,11 +2,12 @@
 
 Credits to Valve Credits to Valve Valve Valve Valve goat king ablablalblblabl
 
-sfm but 64 bit and on a newer engine, so it doesnt die the second you load a big map or 10 models lol
+## whats new
 
-## whats in it (stuff sfm doesnt have)
-
-- 64 bit, uses all your ram, no more "out of memory" crashes every 5 min
+- added nvidia rtx + dlss 5 support
+- bumped up the render quality
+- beefed up the engine and optimized a ton of stuff
+- 64 bit, uses all your ram, no more out of memory
 - no 32 light limit on props anymore, put as many lights as you want
 - autosave!! if it crashes or your power goes out you get a "recover session" thing next time you open it
 - sun & sky panel with weather: rain, snow, fog, wind. you can key all of it so rain starts slow and gets heavier etc
@@ -76,24 +77,6 @@ sfm64 stands on a lot of other peoples work, huge thanks to all of them
 **people**
 - everyone who tested the betas, sent crash logs and screenshots, and told me what was broken
 - the fc community for years of models, maps, scripts and tutorials
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
