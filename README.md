@@ -2,6 +2,8 @@
 
 Credits to Valve Credits to Valve Valve Valve Valve goat king
 
+Engine Stress test : 1.5M Models + 500k Lights = No Crash (Still depends on the thing you are working on)
+
 ## whats new
 
 - added nvidia rtx + dlss 5 support
