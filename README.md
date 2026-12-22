@@ -1,6 +1,6 @@
 # SFM64
 
-Credits to Valve Credits to Valve Valve Valve Valve goat king ablablalblblabl
+Credits to Valve Credits to Valve Valve Valve Valve goat king
 
 ## whats new
 
